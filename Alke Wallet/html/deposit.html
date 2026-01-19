@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Depositar</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-dark bg-dark px-4">
+<span class="navbar-brand">Wallet Ejecutivo</span>
+<div>
+<a href="transfer.html" class="btn btn-outline-light btn-sm">Transferir</a>
+<a href="recipient.html" class="btn btn-outline-light btn-sm">Destinatarios</a>
+<a href="dashboard.html" class="btn btn-outline-light btn-sm">Movimientos</a>
+</div>
+</nav>
+<div class="container mt-5">
+<h4>Depositar dinero</h4>
+<p>Mi saldo: $<span id="currentBalance"></span></p>
+<form id="depositForm">
+<input type="number" name="amountInput" class="form-control mb-3" placeholder="Monto">
+<button class="btn btn-info w-100">Depositar</button>
+</form>
+</div>
+<script src="../js/storageHelper.js"></script>
+<script src="../js/deposit.js"></script>
+</body>
+</html>
